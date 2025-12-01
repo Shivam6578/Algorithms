@@ -1,4 +1,4 @@
-FROM gitpod/workspace-java-21:2025-05-14-07-50-25
+FROM gitpod/workspace-java-21:2025-11-14-10-05-32
 
 ENV LLVM_SCRIPT="tmp_llvm.sh"
 
